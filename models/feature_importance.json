@@ -1,0 +1,147 @@
+{
+  "method": "permutation",
+  "note": "SHAP unavailable (ModuleNotFoundError: No module named 'shap'); used permutation importance.",
+  "unit": "RMSE increase ($)",
+  "features": [
+    {
+      "feature": "living_area",
+      "importance": 142813.2753686934,
+      "share_pct": 39.418030446083065,
+      "relative_pct": 100.0
+    },
+    {
+      "feature": "neighborhood",
+      "importance": 87616.02611355734,
+      "share_pct": 24.182984221830257,
+      "relative_pct": 61.350057189966215
+    },
+    {
+      "feature": "dist_downtown_km",
+      "importance": 35824.815834251815,
+      "share_pct": 9.888042113971554,
+      "relative_pct": 25.085074018339544
+    },
+    {
+      "feature": "property_age",
+      "importance": 30588.21122487472,
+      "share_pct": 8.442681804199019,
+      "relative_pct": 21.418324834233214
+    },
+    {
+      "feature": "lot_size",
+      "importance": 28452.819283218712,
+      "share_pct": 7.85329020630161,
+      "relative_pct": 19.923091330104707
+    },
+    {
+      "feature": "property_type",
+      "importance": 11492.98032525078,
+      "share_pct": 3.17218863027547,
+      "relative_pct": 8.047557410597838
+    },
+    {
+      "feature": "bedrooms",
+      "importance": 9235.464647100254,
+      "share_pct": 2.549089541594009,
+      "relative_pct": 6.466811032278021
+    },
+    {
+      "feature": "area_per_bedroom",
+      "importance": 8896.782676460924,
+      "share_pct": 2.45560960287168,
+      "relative_pct": 6.229660830544342
+    },
+    {
+      "feature": "longitude",
+      "importance": 2575.870309248494,
+      "share_pct": 0.7109684587303888,
+      "relative_pct": 1.803663071656684
+    },
+    {
+      "feature": "dist_school_km",
+      "importance": 1729.9157895231415,
+      "share_pct": 0.47747573245232894,
+      "relative_pct": 1.2113130134835928
+    },
+    {
+      "feature": "dist_park_km",
+      "importance": 1302.9088187139773,
+      "share_pct": 0.3596171248922709,
+      "relative_pct": 0.9123163202792789
+    },
+    {
+      "feature": "dist_transit_km",
+      "importance": 790.6749608196872,
+      "share_pct": 0.2182349616874494,
+      "relative_pct": 0.553642480909736
+    },
+    {
+      "feature": "sale_year",
+      "importance": 542.0860206578567,
+      "share_pct": 0.14962168756036778,
+      "relative_pct": 0.379576772018135
+    },
+    {
+      "feature": "latitude",
+      "importance": 442.61091587771955,
+      "share_pct": 0.12216546755051348,
+      "relative_pct": 0.3099228098613764
+    },
+    {
+      "feature": "bathrooms",
+      "importance": 0.0,
+      "share_pct": 0.0,
+      "relative_pct": 0.0
+    }
+  ],
+  "groups": [
+    {
+      "group": "Living area",
+      "importance": 151710.05804515432,
+      "share_pct": 41.873640048954755,
+      "relative_pct": 100.0
+    },
+    {
+      "group": "Location",
+      "importance": 130282.82274199217,
+      "share_pct": 35.95948808111477,
+      "relative_pct": 85.87619332609798
+    },
+    {
+      "group": "Property age",
+      "importance": 30588.21122487472,
+      "share_pct": 8.44268180419902,
+      "relative_pct": 20.16228298836362
+    },
+    {
+      "group": "Lot size",
+      "importance": 28452.819283218712,
+      "share_pct": 7.853290206301611,
+      "relative_pct": 18.754734952873157
+    },
+    {
+      "group": "Property type",
+      "importance": 11492.98032525078,
+      "share_pct": 3.1721886302754703,
+      "relative_pct": 7.575621862744302
+    },
+    {
+      "group": "Bedrooms",
+      "importance": 9235.464647100254,
+      "share_pct": 2.5490895415940096,
+      "relative_pct": 6.087575712581595
+    },
+    {
+      "group": "Sale date",
+      "importance": 542.0860206578567,
+      "share_pct": 0.1496216875603678,
+      "relative_pct": 0.3573171269214811
+    },
+    {
+      "group": "Bathrooms",
+      "importance": 0.0,
+      "share_pct": 0.0,
+      "relative_pct": 0.0
+    }
+  ]
+}

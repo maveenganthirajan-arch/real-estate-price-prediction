@@ -1,0 +1,20 @@
+{
+  "rows_raw": 3030,
+  "duplicates_removed": 30,
+  "invalid_values_nulled": {
+    "bedrooms": 6,
+    "bathrooms": 0,
+    "living_area": 6,
+    "year_built": 6,
+    "lot_size": 0
+  },
+  "dropped_missing_critical": 31,
+  "price_outliers_removed": 9,
+  "rows_clean": 2960,
+  "missing_after_cleaning": {
+    "bedrooms": 6,
+    "bathrooms": 44,
+    "lot_size": 30,
+    "year_built": 65
+  }
+}
