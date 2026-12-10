@@ -1,0 +1,14 @@
+# The raw dataset is ~150 MB. GitHub rejects any file over 100 MB, so NEVER commit it.
+data/
+*.download
+*.invalid
+
+# Python / editor junk
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# NOTE: fraud_model.joblib, metrics.json and sample_transactions_to_upload.csv
+# must NOT be ignored - the deployed website needs them.
